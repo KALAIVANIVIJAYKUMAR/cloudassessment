@@ -1,0 +1,27 @@
+fibonacciSeries.vbs
+function to calculate fibonacci fibonacciSeries
+dim a,b temp,i
+a=0
+b=1
+output the frist two numbers in the fibonacci sequence
+fibonacci=a & "," & b
+for i=2 to n-1
+temp=a+b
+fibonacci=fibonacci&","&temp
+a=b
+b=temp
+next 
+end function
+    main program
+    dim n,result
+    n=inputbox("enter the number of terms in the fibonacci series)
+    validate the input
+    if is numeric (n)then
+        n=cint(n) 
+        if n<=0 then
+            msgbox"please enter a positive interger ".,vb exlamaction
+        else
+            result=fibonacci(n)
+            msgbox fibonacciSerie for "& n &"terms is:"result
+        end if  
+        msg"invalid input.please entera numeric value.",vb  exlamaction    
