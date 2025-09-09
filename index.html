@@ -1,31 +1,36 @@
-<!DOCTYPE html>  
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <!-- Link to Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <nav class="bg-black p-4">
-        <ul class="flex space-x-6">
-            <li>
-                <a href="./Intex.html" class="text-white">Home</a>
-            </li>
-            <li>
-                <a href="./about.html" class="text-white">About</a>   
-            </li>
-            <li>
-                <a href="./contact.html" class="text-white">Contact</a>
-            </li> 
-            <li>
-                <a href="./more.html" class="text-white">More</a>
-            </li>
-        </ul>
-    </nav>
-    <footer class="bg-rose-300">
-        <h1>Death is unexecepted</h1>
- </footer>
+<body class="bg-gradient-to-br from-sky-100 to-indigo-200 min-h-screen flex flex-col justify-between">
+
+  <!-- Navigation -->
+  <nav class="bg-indigo-700 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-4">
+      <ul class="flex justify-center space-x-8">
+        <li><a href="./Index.html" class="text-white font-semibold hover:text-yellow-300 transition">Home</a></li>
+        <li><a href="./about.html" class="text-white font-semibold hover:text-yellow-300 transition">About</a></li>
+        <li><a href="./contact.html" class="text-white font-semibold hover:text-yellow-300 transition">Contact</a></li>
+        <li><a href="./more.html" class="text-white font-semibold hover:text-yellow-300 transition">More</a></li>
+      </ul>
+    </div>
+  </nav>
+<!-- Image Section -->
+<section class="flex justify-center items-center py-10">
+  <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" 
+       alt="Inspirational Mountain Scene" 
+       class="rounded-xl shadow-2xl border-4 border-indigo-300 hover:scale-105 transition-transform duration-300 w-full max-w-3xl" />
+</section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-pink-400 to-red-400 text-white text-center py-6 mt-10">
+    <h1 class="text-xl font-bold tracking-wide">Death is unexpected</h1>
+    <p class="text-sm mt-2">Cherish every moment. Live fully.</p>
+  </footer>
+
 </body>
 </html>
